@@ -1,8 +1,8 @@
-.c
-.cpp
-.exe
-.ilk
-.obj
-.pdb
-.exe
+*.c
+*.cpp
+*.exe
+*.ilk
+*.obj
+*.pdb
+*.exe
 12/
